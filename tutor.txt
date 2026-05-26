@@ -1,0 +1,13 @@
+git add .
+git commit -m "update ALG"
+git push -u origin main
+
+jika ambil dario main maka ganti jio dengan main
+
+perrabrui lokal dari repositori
+
+git checkout jio
+git pull origin jio
+
+
+Merdeka coba
